@@ -1,0 +1,1 @@
+A continuación de procede a explicar el funcionamiento del programa y código desarrollados: 
