@@ -1,1 +1,5 @@
 Con respecto a la investigación realizada en el proceso se encontraron útiles las siguientes fuentes:
+
+https://living-sun.com/es/javafx-8/345885-how-to-select-multiple-shapes-drag-and-drop-in-java-fx-javafx-8.html
+
+https://www.logicbus.com.mx/blog/compuertas-logicas/
