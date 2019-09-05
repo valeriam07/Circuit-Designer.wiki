@@ -1,6 +1,4 @@
 Welcome to the Circuit-Designer wiki!
-***
-
 
 _¡Bienvenido!_
 
