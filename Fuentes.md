@@ -5,3 +5,5 @@ Con respecto a la investigación realizada en el proceso se encontraron útiles 
 * https://www.logicbus.com.mx/blog/compuertas-logicas/
 
 * https://docs.oracle.com/javafx/2/drag_drop/HelloDragAndDrop.java.html
+
+*https://stackoverrun.com/es/q/5391585
