@@ -16,7 +16,7 @@ Boton: Esta contiene las acciones ocurridas al presionar el boton simulate, prin
 AddImage: Se encarga de posicionar las imagenes sobre los labels de la compuerta respectiva
 
 
-SelectComp: Indica 
+SelectComp: Indica la compuerta a la que se le va a realizar el drag and drop mediante la funcion OnClickDetected()
 
 
 
