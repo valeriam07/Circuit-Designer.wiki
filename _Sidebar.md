@@ -12,7 +12,7 @@
 * [Problemas](https://github.com/valeriam07/Circuit-Designer/issues)
 
 **_Código_**
-* [Funcionamiento](https://github.com/valeriam07/Circuit-Designer/wiki/Funcionamiento)
+* [Controller](https://github.com/valeriam07/Circuit-Designer/wiki/Funcionamiento)
 * [Diagrama de clases]
 
 
