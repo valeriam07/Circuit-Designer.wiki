@@ -6,5 +6,5 @@ Su funcion es crear las funciones relacionadas con la conexión de nodos, compue
 
 **Método:**
 
-`BoundLine():` Esta clase hace set de los valores de inicio y final de la línea, los cuales se conectan a un círculo respectivo. Asigna todas las características físicas a dicho elemento, de las cuales ciertos datos son enviados desde la clase _Controller_.
+_BoundLine():_ Esta clase hace set de los valores de inicio y final de la línea, los cuales se conectan a un círculo respectivo. Asigna todas las características físicas a dicho elemento, de las cuales ciertos datos son enviados desde la clase _Controller_.
 
