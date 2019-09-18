@@ -1,4 +1,4 @@
-### Class BoundLine:
+### `Class BoundLine:`
 
 Su funcion es crear las funciones relacionadas con la conexión de nodos, compuertas y relación de datos para operar. La clase _BoundLine_ es compuesta y se encuentra dentro de la clase _Controller_; además extiende de `Line`. A nivel gráfico genera dos círculos y una línea conectados entre si.
 
