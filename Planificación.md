@@ -12,7 +12,7 @@ A la hora de comenzar a trabajar en el proyecto propuesto se realizo una organiz
 
 5. Para hacer mas eficiente la obtención de valores desde el botón de entrada se hizo un disable del mismo luego de que este fuera conectado a un **nodo**, esto para efectos de la **tabla de verdad** y del resultado del circuito.
 
-6.A continuación se busco la manera de obtener una salida de un nodo y usarla como entrada de otro, así como combinar salidas para crear una nueva operación.
+6. A continuación se busco la manera de obtener una salida de un nodo y usarla como entrada de otro, así como combinar salidas para crear una nueva operación.
 
 7. Para la **tabla de verdad** se utilizo el botón `Simulate`, el cual genera una nueva ventana con los datos booleanos de las entradas originales y la salida final. Para esto se llama una clase encargada de añadir las entradas guardadas en una lista a la tabla, así como la salida.
 
