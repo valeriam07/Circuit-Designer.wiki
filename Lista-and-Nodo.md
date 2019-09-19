@@ -22,4 +22,15 @@ _getIn1():_ retorna el valor de _In1_
 
 _getIn2():_ retorna el valor de _In2_
 
+### `Class Nodo:`
+Crea los nodos para las listas enlazadas generadas por la clase Lista.
+
+Atributos: 
+1. _int dato:_ contiene el numero que ingresa como nuevo nodo
+2. _Nodo next:_ este nodo es para leer una lista, inicia en null y representa el nodo siguiente a current; que seria la posición actual de la lista que se recorre.
+
+Constructor:
+_Nodo():_ Instancia el valor de _dato_ y _next_ en la memoria.
+
+
 
