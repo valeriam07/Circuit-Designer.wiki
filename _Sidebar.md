@@ -13,9 +13,10 @@
 
 **_Código_**
 * [Controller](https://github.com/valeriam07/Circuit-Designer/wiki/Funcionamiento)
-* [BoundLine](https://github.com/valeriam07/Circuit-Designer/wiki/BoundLine)
-* [Anchor](https://github.com/valeriam07/Circuit-Designer/wiki/Anchor)
+* [Controller.BoundLine](https://github.com/valeriam07/Circuit-Designer/wiki/BoundLine)
+* [Controller.Anchor](https://github.com/valeriam07/Circuit-Designer/wiki/Anchor)
 * [DragDropButton](https://github.com/valeriam07/Circuit-Designer/wiki/DragDropButton)
+* [Operaciones](https://github.com/valeriam07/Circuit-Designer/wiki/Operaciones)
 * [Diagrama de clases](https://github.com/valeriam07/Circuit-Designer/blob/master/Diagrama%20de%20clases.jpg)
 
 
