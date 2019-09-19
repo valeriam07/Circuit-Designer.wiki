@@ -30,6 +30,7 @@ Crea los nodos para las listas enlazadas generadas por la clase Lista.
 2. _Nodo next:_ este nodo es para leer una lista, inicia en null y representa el nodo siguiente a current; que seria la posición actual de la lista que se recorre.
 
 **Constructor:**
+
 _Nodo():_  Instancia el valor de _dato_ y _next_ en la memoria.
 
 
