@@ -17,6 +17,7 @@
 * [Controller.Anchor](https://github.com/valeriam07/Circuit-Designer/wiki/Anchor)
 * [DragDropButton](https://github.com/valeriam07/Circuit-Designer/wiki/DragDropButton)
 * [Operaciones](https://github.com/valeriam07/Circuit-Designer/wiki/Operaciones)
+* [Lista y Nodo](https://github.com/valeriam07/Circuit-Designer/wiki/Lista-and-Nodo)
 * [Diagrama de clases](https://github.com/valeriam07/Circuit-Designer/blob/master/Diagrama%20de%20clases.jpg)
 
 
