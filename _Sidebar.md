@@ -18,6 +18,7 @@
 * [DragDropButton](https://github.com/valeriam07/Circuit-Designer/wiki/DragDropButton)
 * [Operaciones](https://github.com/valeriam07/Circuit-Designer/wiki/Operaciones)
 * [Lista y Nodo](https://github.com/valeriam07/Circuit-Designer/wiki/Lista-and-Nodo)
+* [Tabla de Verdad y Dato](https://github.com/valeriam07/Circuit-Designer/wiki/Tabla-de-Verdad-and-Dato)
 * [Diagrama de clases](https://github.com/valeriam07/Circuit-Designer/blob/master/Diagrama%20de%20clases.jpg)
 
 
