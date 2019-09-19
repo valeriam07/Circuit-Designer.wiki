@@ -10,16 +10,16 @@ Contiene el algoritmo para generar listas enlazadas y agregar nodos a este. Se u
 
 **Constructor:**
 
-_Lista():_ instancia el valor de first y el String Lista en la memoria.
+_Lista():_ instancia el valor de _first_ y el _String Lista_ en la memoria.
 
 **Métodos:**
 
-_addLast():_ añade números al final de la lista conforme se añadan nuevas entradas
+_addLast():_ añade nodos al final de la lista conforme se añadan nuevas entradas
 
-_getSize():_ retorna el valor de int size 
+_getSize():_ retorna el valor de _int size_ 
 
-_getIn1():_ retorna el valor de In1
+_getIn1():_ retorna el valor de _In1_
 
-_getIn2():_ retorna el valor de In2
+_getIn2():_ retorna el valor de _In2_
 
 
