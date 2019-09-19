@@ -13,7 +13,7 @@
 
 **_Código_**
 * [Controller](https://github.com/valeriam07/Circuit-Designer/wiki/Funcionamiento)
-* [Diagrama de clases]
+* [Diagrama de clases](Diagrama de clases.jpg)
 
 
 
