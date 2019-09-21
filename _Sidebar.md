@@ -12,7 +12,7 @@
 * [Problemas](https://github.com/valeriam07/Circuit-Designer/issues)
 
 **_Código_**
-* [Controller](https://github.com/valeriam07/Circuit-Designer/wiki/Funcionamiento)
+* [Controller](https://github.com/valeriam07/Circuit-Designer/wiki/Controller)
 * [Controller.BoundLine](https://github.com/valeriam07/Circuit-Designer/wiki/BoundLine)
 * [Controller.Anchor](https://github.com/valeriam07/Circuit-Designer/wiki/Anchor)
 * [DragDropButton](https://github.com/valeriam07/Circuit-Designer/wiki/DragDropButton)
