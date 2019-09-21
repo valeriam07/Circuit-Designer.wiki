@@ -8,7 +8,8 @@
 **_Desarrollo_**
 
 * [Planificación](https://github.com/valeriam07/Circuit-Designer/wiki/Planificación)
-* [Historias de Usuario](https://github.com/valeriam07/Circuit-Designer/projects)
+* [Plan de Iteraciones](https://github.com/valeriam07/Circuit-Designer/projects)
+* [Historias de Usuario](https://github.com/valeriam07/Circuit-Designer/wiki/Historias-de-Usuario)
 * [Problemas](https://github.com/valeriam07/Circuit-Designer/issues)
 
 **_Código_**
